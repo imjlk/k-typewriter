@@ -2,9 +2,9 @@
 Contributors: imjlk
 Tags: block, typewriter, headline, hero, multilingual
 Requires at least: 6.6
-Tested up to: 7.0
+Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -94,6 +94,12 @@ Yes. The plugin includes a WordPress.org Playground blueprint, so maintainers ca
 
 == Changelog ==
 
+= 1.0.2 =
+
+* Confirmed compatibility with WordPress 7.1.
+* Updated CI and release workflows to smoke test WordPress 7.1 stable before WordPress.org deploys.
+* Bumped plugin metadata for the WordPress 7.1 compatibility release.
+
 = 1.0.1 =
 
 * Confirmed compatibility with WordPress 7.0.
@@ -109,6 +115,10 @@ Yes. The plugin includes a WordPress.org Playground blueprint, so maintainers ca
 * Added bundled starter and advanced patterns, WordPress Playground demos, packaging, local `wp-env` tooling, smoke tests, and release workflows.
 
 == Upgrade Notice ==
+
+= 1.0.2 =
+
+Compatibility release for WordPress 7.1.
 
 = 1.0.1 =
 

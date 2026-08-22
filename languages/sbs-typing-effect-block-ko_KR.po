@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Stroke by stroke typing effect Block 1.0.1\n"
+"Project-Id-Version: Stroke by stroke typing effect Block 1.0.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/sbs-typing-effect-"
 "block\n"
 "POT-Creation-Date: 2026-05-03T05:55:00+00:00\n"
@@ -47,9 +47,8 @@ msgid "https://profiles.wordpress.org/imjlk/"
 msgstr ""
 
 #: includes/class-k-typewriter-plugin.php:79
-#, fuzzy
 msgid "Ready-to-use patterns for Stroke by stroke typing effect Block."
-msgstr "K Typewriter용 바로 쓸 수 있는 패턴입니다."
+msgstr "Stroke by stroke typing effect Block용 바로 쓸 수 있는 패턴입니다."
 
 #. translators: %s: locale-aware list of animated messages.
 #: includes/class-k-typewriter-plugin.php:297

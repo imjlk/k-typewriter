@@ -291,28 +291,23 @@ export default function Edit( {
 		} );
 	};
 
+	const previewToggleLabel = isPreviewPlaying
+		? __( 'Pause preview', 'sbs-typing-effect-block' )
+		: __( 'Play preview', 'sbs-typing-effect-block' );
+
 	return (
 		<>
 			<BlockControls>
 				<ToolbarGroup>
 					<ToolbarButton
+						aria-label={ previewToggleLabel }
 						icon={
 							isPreviewPlaying
 								? 'controls-pause'
 								: 'controls-play'
 						}
 						isPressed={ isPreviewPaused }
-						label={
-							isPreviewPlaying
-								? __(
-										'Pause preview',
-										'sbs-typing-effect-block'
-								  )
-								: __(
-										'Play preview',
-										'sbs-typing-effect-block'
-								  )
-						}
+						label={ previewToggleLabel }
 						onClick={ () =>
 							setIsPreviewPaused(
 								( currentIsPreviewPaused ) =>

@@ -1,0 +1,27 @@
+# WordPress 7.1 Release Verification
+
+WordPress 7.1 is a stable release, so compatibility coverage belongs in the
+normal CI and release workflows. This note stays out of the WordPress.org
+release package and records the manual commands for rechecking the 7.1 target
+locally.
+
+## Local WordPress 7.1 Smoke
+
+```bash
+WP_ENV_PORT=8899 WP_ENV_CORE=WordPress/WordPress#7.1 pnpm exec wp-env start --update
+WP_ENV_PORT=8899 WP_ENV_CORE=WordPress/WordPress#7.1 pnpm exec wp-env run cli wp core update-db --allow-root
+PLAYWRIGHT_BASE_URL=http://localhost:8899 pnpm run test:smoke
+WP_ENV_PORT=8899 WP_ENV_CORE=WordPress/WordPress#7.1 pnpm exec wp-env stop
+```
+
+## Release Expectations
+
+1. `readme.txt` should advertise `Tested up to: 7.1`.
+2. CI should smoke test both the minimum supported WordPress target and
+   WordPress 7.1 stable.
+3. The release workflow should pass both smoke targets before the WordPress.org
+   SVN deploy step.
+4. The GitHub Actions JavaScript actions should use Node.js 24-compatible
+   action runtimes.
+5. The release tag should bump the plugin version so WordPress.org users receive
+   the compatibility update.

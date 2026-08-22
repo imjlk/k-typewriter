@@ -66,9 +66,9 @@ jobs:
                     - name: WordPress 6.6 minimum
                       core: WordPress/WordPress#6.6
                       artifact: wordpress-66
-                    - name: WordPress 7.0 stable
-                      core: WordPress/WordPress#7.0
-                      artifact: wordpress-70
+                    - name: WordPress 7.1 stable
+                      core: WordPress/WordPress#7.1
+                      artifact: wordpress-71
         env:
             WP_ENV_CORE: ${{ matrix.core }}
 
