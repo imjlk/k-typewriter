@@ -208,7 +208,8 @@ final class K_Typewriter_Plugin {
 					class="<?php echo esc_attr( implode( ' ', $root_classes ) ); ?>"
 					data-wp-interactive="<?php echo esc_attr( self::STORE_NAMESPACE ); ?>"
 					data-wp-context="<?php echo esc_attr( $context ); ?>"
-					data-wp-init--typewriter="callbacks.init"
+					<?php // data-wp-init--id is ignored on WordPress 7.2, and ---id needs 6.9. One callback, so leave it unsuffixed. ?>
+					data-wp-init="callbacks.init"
 					data-wp-class--is-playing="context.isPlaying"
 					data-wp-class--is-paused="context.isPaused"
 					data-wp-class--is-complete="context.isComplete"

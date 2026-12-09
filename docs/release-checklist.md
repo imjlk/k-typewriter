@@ -18,7 +18,7 @@
 ## Compatibility
 
 1. Verify the plugin still activates on WordPress 6.6 / PHP 8.0.
-2. Verify a minimal smoke test on WordPress 7.1 stable.
+2. Verify a minimal smoke test on WordPress 7.2 stable.
 3. Run the unit tests for the typewriter engine helpers.
 
 ## Packaging
