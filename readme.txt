@@ -97,6 +97,7 @@ Yes. The plugin includes a WordPress.org Playground blueprint, so maintainers ca
 = 1.0.3 =
 
 * Confirmed compatibility with WordPress 7.2.
+* Switched the front-end init directive to unsuffixed data-wp-init so the typewriter starts on WordPress 7.2.
 * Updated CI and release workflows to smoke test WordPress 7.2 stable before WordPress.org deploys.
 * Bumped plugin metadata for the WordPress 7.2 compatibility release.
 
